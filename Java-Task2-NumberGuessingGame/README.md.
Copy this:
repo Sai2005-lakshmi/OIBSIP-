@@ -1,0 +1,39 @@
+Number Guessing Game
+
+Oasis Infobyte – Java Development Internship
+
+Task 2: Number Guessing Game
+
+About the Project
+
+This is a Java-based Number Guessing Game in which the computer generates a random number between 1 and 100. The player must guess the correct number within a maximum of 7 attempts.
+
+Features
+
+- Random number generation.
+- Too High and Too Low hints.
+- Maximum 7 attempts per round.
+- Attempt counter.
+- Play Again option.
+- Score tracking.
+- Input validation.
+
+Technologies Used
+
+- Java
+- Scanner
+- Random
+- Loops and conditional statements
+
+How to Run
+
+1. Download "Main.java".
+2. Compile using "javac Main.java".
+3. Run using "java Main".
+
+Internship
+
+Oasis Infobyte – Java Development Internship
+
+Project: Number Guessing Game
+Task: Task 02
